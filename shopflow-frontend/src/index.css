@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-paper text-ink font-body antialiased;
+  }
+  ::selection {
+    @apply bg-teal-light;
+  }
+  *:focus-visible {
+    outline: 2px solid #0F6E6E;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .font-nums {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+  .tear-edge {
+    background-image:
+      linear-gradient(-45deg, #FBF7EF 6px, transparent 6px),
+      linear-gradient(45deg, #FBF7EF 6px, transparent 6px);
+    background-size: 12px 12px;
+    background-position: top left;
+    background-repeat: repeat-x;
+  }
+  .dotted-leader {
+    background-image: radial-gradient(circle, #C7BFA8 1px, transparent 1px);
+    background-size: 6px 4px;
+    background-repeat: repeat-x;
+    background-position: bottom 4px left;
+  }
+}
